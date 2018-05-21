@@ -1,1 +1,1 @@
-Welcome to the ErriezTM1637 wiki!
+Erriez TM1637 LED and key-scan library for Arduino.
